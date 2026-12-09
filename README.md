@@ -2,27 +2,28 @@
   <img alt="Gifs Gamer" height="350" width="600" src="https://cdnb.artstation.com/p/assets/images/images/048/282/733/original/exceptrea-gamerroom-1-revisioned-0.gif?1649761105">
 </div>
 
---- 
+
+<br>
 
 <h1 align="center">😎 Eai, sou o Lucas Soares </h1>
 
 <h3 align="center">Desenvolvedor Full Stack | Automação de Processos </h3>
 
-## 🎯Sobre mim: 
+
+## 🎯About me: 
 
 💬 Atualmente curso **Ciência da Computação** na **UNICAP**. Sou formado como **Técnico em Desenvolvimento de Sistemas** pela **ETE Porto Digital** e **Técnico em Tecnologia da Informação** pelo **SENAI**.
 
 🧑🏽‍💻[Acesse meu Linkedin](https://www.linkedin.com/in/lucassoares32)
 
-- 🖥️ Suporte Têcnico
-- ⌨️ Programador 
-- 👾 Nerd
-- 🧠 Analitico 
-- 🤓 Foco no estudos
-
+- 🖥️ Têcnico em Informática - SENAI/2023
+- ⌨️ Programador e desenvolvedor
+- 👾 Nerd 
+- 🧠 Sempre Estudando
+- 🌌 Fascinado pelo vazio do universo
 ---
 
-### 🛠️ *My Technologies*
+### 🛠️ My Technologies
 
 #### 1. Linguagens e Frameworks
 
@@ -59,27 +60,5 @@
 
 </div>
 
----
+--- 
 
-### 💻 *Projects* 
-
-
-1. [Sistema de Gestão Escolar](https://github.com/Soares431/Sistema_de_Gestao_Escolar)
-2. [Critografia de Cifra de Hil](https://github.com/Soares431/Critografia_de_Cifra_de_Hil)
-3. [Codigo Morse](https://github.com/Soares431/Codigo-Morse)
-
-<!-- ---
-
-### 📃 *Certificates*
-
-| **Curso** | **Ano de Conclusão** | 
-| ----- | ---------------- | 
-| Têcnico em Desenvolvimento de Sistema | 2025 | 
-| Têcnico Informática  | 2023 | 
-| Manutenção  de computadores  | 2023 |
-| Desenvolvimento de Software  | 2022 | -->
-
-
----
-
-![Lucas Soares GitHub stats](https://github-readme-stats.vercel.app/api?username=soares431&show_icons=true&theme=radical)
