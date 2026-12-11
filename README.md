@@ -28,7 +28,6 @@
 - ⌨️ Programador e desenvolvedor
 - 👾 Nerd 
 - 🧠 Sempre Estudando
-- 🌌 Fascinado pelo vazio do universo
 ---
 
 ## 🛠️ My Technologies
